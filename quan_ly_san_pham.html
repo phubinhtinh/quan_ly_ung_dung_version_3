@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản Lý Sản Phẩm</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <script src="./scrip.js" defer></script>
+</head>
+<body class="w-full h-[100vh] bg-[#f3f4f6] flex justify-center items-center">
+    <div class="container w-[900px] h-[750px] bg-white p-[30px] rounded-[20px]">
+        <div class="header flex justify-center text-[#88b1bf] text-[30px] font-bold pb-[60px]">
+            Bài Tập CRUD DOM: Quản Lý Sản Phẩm
+        </div>
+        <div class="content-1 shadow-md p-[20px] rounded-[20px]">
+            <div class="content-son-1 text-[#88b1bf] text-[20px] font-bold pb-[20px]">
+                Thêm Sản Phẩm
+            </div>
+            <div class="content-son-2 pb-[20px]">
+                <input type="text" placeholder="Tên Sản Phẩm" class="input-item-1 border-[1px] w-[100%] h-[50px] pl-[20px]
+                rounded-[10px]" id="input-id-1">
+            </div>
+            <div class="content-son-3 pb-[20px]">
+                <input type="text" placeholder="Giá (VNĐ)" class="input-item-1 border-[1px] w-[100%] h-[50px] pl-[20px]
+                rounded-[10px]" id="input-id-2">
+            </div>
+            <div class="content-son-4">
+                <button class="w-[200px] h-[50px] bg-[#88b1bf] rounded-[10px] text-white font-bold hover:bg-gray-300
+                " id="button-id">
+                    Thêm Sản Phẩm
+                </button>
+            </div>
+        </div>
+        <div class="content-2 w-full">
+            <div class="content-son-1 pt-[20px] pb-[20px] text-[#88b1bf] text-[20px] font-bold">
+                Danh Sách Sản Phẩm
+            </div>
+            <table class="w-full">
+                <thead class="rounded-[20px]">
+                    <tr class="items-tr bg-[#88b1bf] text-white">
+                        <th class="items-th pt-[5px] pb-[5px]">ID</th>
+                        <th class="items-th pl-[150px] pt-[20px] pb-[10px]">Tên Sản Phẩm</th>
+                        <th class="items-th pl-[150px] pt-[20px] pb-[10px]">Thao tác</th>
+                        <th>
+
+                        </th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="items-tr border-b-2">
+                        <th class="items-th pt-[20px]">1</th>
+                        <th class="items-th pl-[150px] pt-[20px]">Bàn phím cơ</th>
+                        <th class="items-th pl-[150px] pt-[20px]">1.200.000</th>
+                        <th class="items-th pl-[150px] pt-[20px]">
+                            <button class="bg-[#f1b100] w-[60px] h-[40px] text-white rounded-[5px] hover:bg-gray-300">
+                                Sửa
+                            </button>
+                            <button class="bg-[#fb2c37] w-[60px] h-[40px] text-white rounded-[5px] hover:bg-gray-300">
+                                Xóa
+                            </button>
+                        </th>
+                    </tr>
+                    <tr class="items-tr border-b-2">
+                        <th class="items-th pt-[20px]">2</th>
+                        <th class="items-th pl-[150px] pt-[20px]">Tủ lạnh</th>
+                        <th class="items-th pl-[150px] pt-[20px]">2.200.000</th>
+                        <th class="items-th pl-[150px] pt-[20px]">
+                            <button class="bg-[#f1b100] w-[60px] h-[40px] text-white rounded-[5px] hover:bg-gray-300">
+                                Sửa
+                            </button>
+                            <button class="bg-[#fb2c37] w-[60px] h-[40px] text-white rounded-[5px] hover:bg-gray-300">
+                                Xóa
+                            </button>
+                        </th>
+                    </tr>
+                    <tr class="items-tr border-b-2">
+                        <th class="items-th pt-[20px]">3</th>
+                        <th class="items-th pl-[150px] pt-[20px]">Máy tính</th>
+                        <th class="items-th pl-[150px] pt-[20px]">5.200.000</th>
+                        <th class="items-th pl-[150px] pt-[20px]">
+                            <button class="bg-[#f1b100] w-[60px] h-[40px] text-white rounded-[5px] hover:bg-gray-300">
+                                Sửa
+                            </button>
+                            <button class="bg-[#fb2c37] w-[60px] h-[40px] text-white rounded-[5px] hover:bg-gray-300">
+                                Xóa
+                            </button>
+                        </th>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</body>
+</html>
